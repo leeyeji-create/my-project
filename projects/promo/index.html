@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>promo web site</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js" type="text/JavaScript"></script>
+</head>
+<body>
+    <div class="nav-menu">
+        <button class="back" aria-label="이전 페이지로 돌아가기">
+            <img src="images/prev.png" alt="">
+        </button>
+
+        <button class="more">
+            <img src="images/section-1_03.png" alt="더보기">
+        </button>
+
+        <div class="more-menu">
+            <button data-target="#trailer">예고편</button>
+            <button data-target="#players">참가자명단</button>
+            <button data-target="#story">진행요원</button>
+            <button data-target="#games">게임목록</button>
+        </div>
+    </div>
+    
+    <section id="intro">
+        <div class="intro-inner">
+          <img src="images/intro_1.png" alt="진행요원" class="intro-guard">
+    
+          <img src="images/logo.png" alt="오징어 게임 로고" class="intro-logo">
+    
+          <button class="intro-cta">
+            참가하기
+          </button>
+          <p class="intro-desc">게임에 참여하시겠습니까?</p>
+        </div>
+    </section> <!-- #intro-->
+    <section id="menu">
+        <nav class="menu-list">
+            <a href="#trailer">
+                <img src="images/menu_1.png" alt="예고편">
+            </a>
+            <a href="#players">
+                <img src="images/menu_2.png" alt="참가자 명단">
+            </a>
+            <a href="#story">
+                <img src="images/menu_3.png" alt="진행요원">
+            </a>
+            <a href="#games">
+                <img src="images/menu_4.png" alt="게임목록">
+            </a>
+        </nav>
+    </section> <!-- #menu -->
+    <section id="trailer">
+        
+        <div class="trailer-video">
+          <a href="https://www.youtube.com/watch?v=Y9E0S0r_Elg" target="_blank">
+            <img src="images/video.jpg" alt="오징어게임3 예고편">
+          </a>
+        </div>
+    </section> <!-- #trailer -->
+    <section id="players">
+  
+
+        <div class="players-slider-wrapper">
+            <div class="players-slider">
+                <div class="player-card">
+                    <img src="images/player_1.png" alt="456번 참가자">
+                </div>
+                <div class="player-card">
+                    <img src="images/player_2.png" alt="333번 참가자">
+                </div>
+                <div class="player-card">
+                    <img src="images/player_3.png" alt="222번 참가자">
+                </div>
+                <div class="player-card">
+                    <img src="images/player_4.png" alt="388번 참가자">
+                </div>
+                <div class="player-card">
+                    <img src="images/120.png" alt="120번 참가자">
+                </div>
+                <div class="player-card">
+                    <img src="images/149.png" alt="149번 참가자">
+                </div>
+                <div class="player-card">
+                    <img src="images/7.png" alt="7번 참가자">
+                </div>
+                <div class="player-card">
+                    <img src="images/player_p.png" alt="프로트맨">
+                </div>
+            </div>
+        </div>
+        <div class="players-pagination">
+            <button class="players-arrow players-prev">&lt;</button>
+            <span class="players-page">1/3</span>
+            <button class="players-arrow players-next">&gt;</button>
+        </div>
+    </section> <!--/#players -->
+    <section id="story">
+        <div class="story-inner">
+            <div class="story-visual">
+                <img src="images/105_30.png" class="story-img is-active" data-index="0">
+                <img src="images/101_30.png" class="story-img" data-index="1">
+                <img src="images/102_30.png" class="story-img" data-index="2">
+                <img src="images/103_30.png" class="story-img" data-index="3">
+                <img src="images/104_30.png" class="story-img" data-index="4">
+            </div>
+            <div class="story-right">
+                <div class="story-copy">
+                    <div class="story-text is-active" data-index="0">
+                        <h2>
+                            영희(Young-hee)
+                            <img src="images/87_35.png" alt="여성" class="gender-icon">
+                        </h2>
+
+                        <p>“무궁화 꽃이 피었습니다.”</p>
+                    
+                        <p>영희는 1세대 자동 감지 인형 시스템입니다.<br>
+                        참가자의 미세한 움직임을 0.2초 이내에 탐지하며<br>
+                        시선 감지 범위를 벗어난 움직임은 즉시 ‘탈락’으로 처리됩니다.</p>
+                    
+                        <p>그녀의 눈은 카메라가 아니라 심판의 렌즈입니다.<br>
+                        감정이 없으며, 오류도 없습니다.</p>
+                    
+                        <p><strong>참고: 시선이 마주쳤다면, 이미 당신은 판정 중입니다.</strong></p>
+                    </div>
+    
+                    <div class="story-text" data-index="1">
+                        <h2>
+                            철수(Chul-soo) 
+                            <img src="images/87_33.png" alt="남성" class="gender-icon">
+                        </h2>
+
+                        <p>“움직임 감지 완료.”</p>
+                    
+                        <p>철수는 영희의 보조형 감시 시스템으로,<br>
+                        좌측 방향 감시와 동기화 데이터를 관리하는<br>
+                        협동 감시 유닛입니다.</p>
+                    
+                        <p>외형은 소년형 인형이지만,<br>
+                        내장된 센서는 군사급 정밀도를 가집니다.</p>
+                    
+                        <p><strong>참고: 그가 고개를 돌리는 순간, 당신의 움직임은<br>
+                        기록됩니다.</strong></p>
+                    </div>
+    
+                    <div class="story-text" data-index="2">
+                        <h2>
+                            동그라미 운영 요원 
+                            <img src="images/88_33.png" alt="여성남성" class="gender-icon-2">
+                        </h2>
+
+                        <p>“보이지 않는 손이 시스템을 움직입니다.”</p>
+                    
+                        <p>○ 표식을 가진 요원은 시설 관리와 운영을 담당하는 인력입니다.<br>
+                        식사 배급, 시신 처리, 무대 세팅까지—모든 과정이 그들의<br> 
+                        손을 거칩니다.</p>
+                    
+                        <p><strong>참고: 말을 걸지 마십시오. <br>
+                        그들은 지시 외의 대화를 허락받지 않았습니다.</strong></p>
+                    </div>
+    
+                    <div class="story-text" data-index="3">
+                        <h2>
+                            세모 무장 요원 
+                            <img src="images/88_33.png" alt="여성남성" class="gender-icon-2">
+                        </h2>
+
+                        <p>“경고는 단 한 번뿐입니다.”</p>
+                    
+                        <p>△ 표식을 가진 요원은 질서 유지를 담당하는 무장 병력입니다.<br>
+                        게임 중 탈선, 반항, 규칙 위반이 발생하면 즉시 제압합니다.</p>
+                    
+                        <p><strong>참고: 그들의 시선이 닿는 곳에서 도망칠 수 없습니다.<br>
+                        총구가 향했다면, 이미 늦었습니다.</strong></p>
+                    </div>
+    
+                    <div class="story-text" data-index="4">
+                        <h2>
+                            네모 감독 요원 
+                            <img src="images/88_33.png" alt="여성남성" class="gender-icon-2">
+                        </h2>
+
+                        <p>“게임장은 시스템으로 관리됩니다.”</p>
+                    
+                        <p>□ 표식을 가진 요원은 모든 구역의 감독자입니다.<br>
+                        게임의 전체 진행을 통제하며,<br>
+                        규칙 위반자에 대한 최종 판단과 집행 승인권을 가지고 있습니다.</p>
+                    
+                        <p><strong>참고: 그들은 말이 적고, 명령은 절대적입니다.<br>
+                        가까이 다가가지 마십시오.</strong></p>
+                    </div>
+    
+                </div>
+                <!-- 스크롤 트리거 -->
+                <div class="story-triggers">
+                    <div class="story-trigger" data-index="0"></div>
+                    <div class="story-trigger" data-index="1"></div>
+                    <div class="story-trigger" data-index="2"></div>
+                    <div class="story-trigger" data-index="3"></div>
+                    <div class="story-trigger" data-index="4"></div>
+                </div>
+            </div>
+        </div> <!-- /#stroy-inner -->
+        <div class="story-scroll">
+            <img src="images/story.png" alt="아래로 스크롤">
+        </div>
+    
+    </section> <!-- /#story -->
+    <section id="games">
+        <div class="games-inner">
+            <div class="game-card card-1" data-modal="game-modal-1"></div>
+            <div class="game-card card-2" data-modal="game-modal-2"></div>
+            <div class="game-card card-3" data-modal="game-modal-3"></div>
+        </div>
+    </section><!-- /#games -->
+
+    <div class="game-modal" id="game-modal-1">
+        <div class="game-modal__backdrop"></div>
+    
+        <div class="game-modal__panel">
+            <button type="button" class="game-modal__close">
+                <img src="images/9898_37.png" alt="닫기">
+            </button>
+    
+            <div class="game-modal__content">
+                <div class="game-modal__image">
+                    <img src="images/66_45.jpg" alt="숨바꼭질 게임">
+                </div>
+    
+                <div class="game-modal__text">
+                    <h2>숨바꼭질</h2>
+    
+                    <p class="game-modal__tag">[시스템 알림]</p>
+    
+                    <p>
+                        제한시간은 30분입니다.<br>
+                        여러분은 무작위로 ‘숨는 자’와 ‘찾는 자’로 구분됩니다.
+                    </p>
+                    <p>
+                        숨는 자는 지정된 구역 안에서 열쇠(Key)를 확보하여<br>
+                        문을 열고 탈출하면 생존할 수 있습니다.
+                    </p>
+                    <p>
+                        찾는 자는 칼(Weapon)을 지급받아 제한시간 안에<br>
+                        숨는 자를 모두 찾아내야 합니다.
+                    </p>
+    
+                    <p class="game-modal__note">
+                        “이제 숨을 수 있다면, 살아남을 수도 있습니다.”
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. 줄넘기 -->
+    <div class="game-modal" id="game-modal-2">
+        <div class="game-modal__backdrop"></div>
+    
+        <div class="game-modal__panel">
+            <button type="button" class="game-modal__close">
+                <img src="images/9898_37.png" alt="닫기">
+            </button>
+    
+            <div class="game-modal__content">
+                <div class="game-modal__image">
+                    <img src="images/game_1.jpg" alt="줄넘기 게임">
+                </div>
+    
+                <div class="game-modal__text">
+                    <h2>줄넘기</h2>
+    
+                    <p class="game-modal__tag">[시스템 알림]</p>
+    
+                    <p>
+                        두 번째 게임은 줄넘기 브리지입니다.<br>
+                        일정 간격으로 설치된 다리 위에서는 거대한 줄이 계속 회전합니다.
+                    </p>
+                    <p>
+                        참가자는 순서대로 다리를 건너야 하며,<br> 
+                        줄을 정확히 넘지 못하거나 떨어질 경우 즉시 탈락합니다.
+                    </p>
+                    <p>
+                        다리의 일부는 강화유리, 일부는 일반유리입니다.<br>
+                        어떤 것이 안전한지는 직접 확인해야 합니다.
+                    </p>
+    
+                    <p class="game-modal__note">
+                        “균형을 잃는 순간, 생존도 끝납니다.”
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- 3. 밀어내기 -->
+    <div class="game-modal" id="game-modal-3">
+        <div class="game-modal__backdrop"></div>
+    
+        <div class="game-modal__panel">
+            <button type="button" class="game-modal__close">
+                <img src="images/9898_37.png" alt="닫기">
+            </button>
+    
+            <div class="game-modal__content">
+                <div class="game-modal__image">
+                    <img src="images/game_2.jpg" alt="밀어내기 게임">
+                </div>
+    
+                <div class="game-modal__text">
+                    <h2>밀어내기</h2>
+    
+                    <p class="game-modal__tag">[시스템 알림]</p>
+    
+                    <p>
+                        각 참가자는 하늘 위에 세워진<br>
+                        원, 세모, 네모의 탑을 따라 순서대로 이동합니다.<br>
+                        통로는 하나뿐이며 누군가는 반드시 떨어져야 합니다.
+                    </p>
+                    <p>
+                        밀어내지 못해도 탈락, 떨어져도 탈락입니다.<br>
+                        마지막까지 버틴 한 명만이 우승자가 됩니다.
+                    </p>
+    
+                    <p class="game-modal__note">
+                        “행운을 빕니다. Good Luck.”
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div> <!-- /.game-modal -->
+</body>
+</html>

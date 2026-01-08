@@ -1,0 +1,1025 @@
+body.no-scroll {
+    overflow: hidden;
+}
+body {
+    overflow-x: hidden;
+}
+/* 1페이지 */
+#intro {
+    width: 100%;
+    height: 100vh;
+    background-image: url("../images/intro_bgbg.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.intro-wrap {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+}
+.lyj {
+    position: absolute; 
+    z-index: 1; 
+
+    transform: translate(-50%, -50%);
+    top: 50%;
+    left: 50%;
+}
+.card {
+    position: absolute;  
+    z-index: 2; 
+          
+    transform: translate(-50%, -50%);
+    left: 50%;
+    top: 41.5%;
+    cursor: pointer;
+    
+}
+.card:hover {
+    animation: card-shake 0.5s ease-in-out infinite;
+}
+@keyframes card-shake {
+    0%   { transform: translate(-50%, -50%) rotate(0deg); }
+    20%  { transform: translate(-50%, -50%) rotate(2deg); }
+    40%  { transform: translate(-50%, -50%) rotate(-2deg); }
+    60%  { transform: translate(-50%, -50%) rotate(2deg); }
+    80%  { transform: translate(-50%, -50%) rotate(-2deg); }
+    100% { transform: translate(-50%, -50%) rotate(0deg); }
+}
+/* 2페이지 */
+#home {
+    width: 100%;
+    height: 100vh;
+
+    background-color: #fafafa;
+
+    opacity: 0;
+    transform: scale(0.96);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+    position:relative;
+    box-sizing:border-box;
+}
+#home.show {
+    opacity: 1;
+    transform: scale(1);
+}
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 107px;
+    z-index: 999;
+    background-color: #fafafa;
+
+    display: flex;
+    align-items: center;
+
+    transform: translateY(-100%);  
+    transition: transform 0.4s ease;
+}
+.header.show {
+    transform: translateY(0);
+}
+.header > ul {
+    display: flex;
+    gap: 10px;
+    margin-left: 20px;
+}
+.header > ul > li {
+    padding: 10px;
+    margin-top: 30px;
+    margin-left: 20px;
+}
+.header > ul > li > a {
+    display: block;
+    text-decoration: none;
+    color: #e64025;
+    font-size: 25px;
+}
+#h_content {
+    width: 100%;
+    height: 730px;
+    justify-content: center; 
+    position: relative;
+}
+#h_content > img {
+    height: 770px;
+    display: block;
+    margin: 0 auto;
+}
+.profile-name {
+    position: absolute;
+    left: 50%;
+    top: 80%;                       
+    transform: translateX(-50%);
+    text-align: center;
+    color: #ffffff;
+    font-weight: 600;
+    line-height: 1;
+}
+.profile-name .ko {
+    font-size: 32px;
+    margin-bottom: 4px;
+}
+.profile-name .en {
+    font-size: 30px;
+    letter-spacing: 2px;
+}  
+/* 타이핑 효과용 커서 */
+.profile-name .ko,
+.profile-name .en {
+    position: relative;
+}
+.profile-name .typing::after {
+    content: '';
+    position: absolute;
+    right: -6px;
+    top: 0;
+    width: 2px;
+    height: 1em;
+    background: #fafafa; 
+    animation: typing-caret 0.8s step-end infinite;
+}
+@keyframes typing-caret {
+    50% { opacity: 0; }
+}  
+#h_text {
+    width: 100%;
+
+    background-color: #5f5f5f;
+    display: flex;
+    align-items: center;
+    padding: 35px 0;  
+    
+    position:absolute;
+    left:0;
+    right:0;
+    bottom:0;
+}
+#h_text p {
+    width: 70%;             
+    margin: 0 auto;        
+    color: #ffffff;
+    text-align: center;     
+    line-height: 1.6;
+    font-size: 20px;      
+}
+/* 3페이지 */
+#profile {
+    width: 100%;
+    height: 100vh;
+    background-color: #fafafa;
+}
+/* 목차 */
+.section-title {
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+    color: #e64025;
+    font-family: "Batang", "Nanum Myeongjo", serif;
+    margin-top: 10px;
+}
+.profile-card {
+    width: 80%;
+    margin: 20px auto 0;
+
+    background-color: #fafafa;
+    border-radius: 12px;
+
+    display: flex;
+    gap: 70px;
+
+    padding: 50px 60px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+.profile-photo img {
+    width: 90%;
+    max-width: 600px;
+    height: auto;
+    border-radius: 4px;
+    object-fit: cover;
+}
+.profile-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    margin-top: 60px;
+}
+.profile-block h3 {
+    font-size: 35px;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #333;
+}
+.profile-block p {
+    font-size: 28px;
+    line-height: 1.7;
+    color: #333;
+    font-size: clamp(5px, 2vw, 25px);
+}
+.skill-icons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 10px;
+}
+.skill-icons img {
+    height: 34px;
+    width: auto;
+    display: block;
+}
+/* 4페이지 */
+#coding {
+    width: 100%;
+    height: 100vh;
+    background-color: #fafafa;
+}
+.skill-wrap {
+    width: 90%;
+    max-width: 1400px;
+    margin: 180px auto;
+    display: flex;
+    justify-content: space-between; 
+    align-items: flex-start;
+    gap: 60px;                       
+}
+.skill-card {
+    flex: 1;
+    max-width: 280px;                
+    height: 380px;                   
+    perspective: 1200px;          
+}
+.skill-inner {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.7s ease;
+}
+.skill-card:hover .skill-inner {
+    transform: rotateY(180deg);      
+}
+.skill-front,
+.skill-back {
+    position: absolute;
+    inset: 0;
+    border-radius: 40px;
+    border: 3px solid #e64025;
+    background-color: #ffffff;
+    padding: 50px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    backface-visibility: hidden;
+    cursor: pointer;
+}
+.skill-front {
+    font-size: 30px;
+    font-weight: bold;
+    color: #e64025;
+    letter-spacing: 2px;
+}
+.skill-back {
+    transform: rotateY(180deg);  
+    font-size: 18px;
+    line-height: 1.6;
+    color: #e64025;
+}
+/* 5페이지 */
+#web {
+    width: 100%;
+    height: 100vh;
+    background-color: #fafafa;
+    position: relative;
+}
+
+.web-board {
+    width: 100%;
+    height: 820px;
+    margin: 80px auto 0;
+    display: flex;
+}
+.web-col {
+    flex: 1;
+    padding: 60px 40px 40px;
+    background-color: #fafafa;
+    border-right: 1px solid #e64025;
+    cursor: pointer;
+    position: relative;
+    text-decoration: none;
+    color: #817f7f;
+}
+.web-col:last-child {
+    border-right: none;
+}
+.web-no {
+    font-size: 60px;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+.web-type {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+.web-tags li {
+    font-size: 20px;
+    line-height: 1.7;
+}
+.web-pointer {
+    position: absolute;
+    left: 50%;
+    top: 45%;              
+    transform: translateX(-50%);
+    width: 45px;                
+}
+.web-mockup {
+    position: absolute;
+    left: 50%;
+    top: 45%;
+    transform: translateX(-50%) translateY(30px) scale(0.9);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s ease, transform 0.4s ease;
+    z-index: 3;
+}
+
+.web-mockup img {
+    display: block;
+    width: 400px;   
+    height: auto;
+    filter: drop-shadow(0 18px 35px rgba(0,0,0,0.4));
+}
+.web-col:hover {
+    background-color: #e64025;
+    color: #fafafa;
+}
+
+.web-col:hover .web-no,
+.web-col:hover .web-type,
+.web-col:hover .web-tags li {
+    color: #fafafa;
+}
+.web-col:hover .web-mockup {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0) scale(1);
+}
+/* 6–8페이지 공통 레이아웃 */
+#sejong,
+#godiva,
+#promo {
+    width: 100%;
+    height: 100vh;
+    background-color: #fafafa;
+}
+#sejong > div,
+#godiva > div,
+#promo > div {
+    height: 100%;
+    margin: 0 auto;
+    display: flex;
+}
+#sejong .text,
+#godiva .text,
+#promo .text {
+    flex: 1;
+    background-color: #fafafa;
+    display: flex;
+    align-items: center; 
+}
+#sejong .text-wrap,
+#godiva .text-wrap,
+#promo .text-wrap {
+    margin-left: 110px; 
+    margin-bottom: 150px;     
+}
+#sejong .text-wrap > p:first-child,
+#godiva .text-wrap > p:first-child,
+#promo .text-wrap > p:first-child {
+    font-size: 20px;
+    letter-spacing: 1px;
+    margin-bottom: 16px;
+}
+#sejong h1,
+#godiva h1,
+#promo h1 {
+    font-size: 70px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 32px;
+    font-family: 'Asta Sans', sans-serif;
+}
+.info {
+    margin-bottom: 30px;
+}
+.info p {
+    font-size: 20px !important;
+    font-weight: 500 !important;
+}
+#sejong .text-wrap > div p,
+#godiva .text-wrap > div p,
+#promo .text-wrap > div p {
+    font-size: 20px;
+    line-height: 1.8;
+}
+#sejong .site,
+#godiva .site,
+#promo .site {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+    background-size: cover;
+    background-position: center center;
+}
+#sejong .site {
+    background-image: url("../images/site_bg_1.jpg");   
+}
+#godiva .site {
+    background-image: url("../images/site_bg_2.jpg");   
+}
+#promo .site {
+    background-image: url("../images/site_bg_3.jpg");   
+}
+.site {
+    position: relative;
+    flex: 1;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+}
+.site-link {
+    display: block;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+    color: inherit;
+}
+.site-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #fff;
+    text-shadow: 0 4px 10px rgba(0,0,0,0.45);
+}
+.site-text h1 {
+    font-size: 64px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+.site-text .go {
+    font-size: 30px;
+    font-weight: 700;
+    transition: transform 0.35s ease;
+    opacity: 0.5;
+}
+.site-link:hover .go {
+    transform: translateX(12px);
+    opacity: 1;
+}
+/* 9페이지 */
+#graphic {
+    width: 100%;
+   
+    background: #fafafa;
+    padding-bottom: 120px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.graphic-slider {
+    width: 1250px;
+    margin: 0 auto;
+    position: relative;
+}
+.g-window {
+    width: 1200px;
+    height: 500px;
+    overflow: hidden;  
+    margin: 100px auto;
+    position: relative;
+}
+.g-track {
+    display: flex;
+    gap: 40px;
+
+    width: calc(360px * 3 + 40px * 2);
+    transition: transform 0.5s ease;
+    margin: 0 auto;     
+}
+/* 카드 */
+.g-item {
+    flex: 0 0 360px;
+    height: 450px;
+    border-radius: 30px;
+    border: 3px solid #e64025; 
+    overflow: hidden;
+    cursor: pointer;
+}
+.g-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;       
+}
+.g-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    z-index: 5;
+}
+.g-btn img {
+    width: 64px;
+    height: 64px;
+}
+.g-btn.prev { left: -70px; }
+.g-btn.next { right: -80px; }
+
+/* 스크롤 */
+.page {
+    position: relative;
+    min-height: 100vh;
+    height: auto;
+    padding-top: 107px; 
+}
+/* 모달 팝업 */
+.g-modal {
+    position: fixed;
+    inset: 0;                      
+    display: none;                 
+    align-items: center;
+    justify-content: center;
+    z-index: 99999 ;     
+}
+.g-modal.show {
+    display: flex;
+}
+.g-modal__overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.9);
+    z-index: 9999;                
+}
+.g-modal__content {
+    position: relative;
+    z-index: 99999;                
+    width: min(90vw, 700px);
+    max-height: 90vh;
+}
+
+.g-modal__content img {
+    width: 90%;
+    display: block;
+}
+.g-modal__close {
+    position: fixed;               
+    top: 25px;
+    right: 35px;
+    z-index: 100000;             
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+
+    transition-duration: 400ms;
+}
+.g-modal__close:hover {
+                transform: rotate(180deg);
+            }
+.g-modal__close img {
+    width: 48px;
+    height: 48px;
+    display: block;
+}
+body.modal-open {
+    overflow: hidden;
+    height: 100vh;
+} 
+/* 1500px 이하 */
+@media (max-width: 1500px) {
+    .profile-photo img {
+        width: 460px; 
+        margin-top: 50px;
+    }
+    #sejong .text-wrap,
+    #godiva .text-wrap,
+    #promo .text-wrap {
+        margin-left: 50px; 
+    }
+    #sejong .text-wrap > p:first-child,
+    #godiva .text-wrap > p:first-child,
+    #promo .text-wrap > p:first-child {
+        font-size: 18px;
+        margin-bottom: 12px;
+    }
+    #sejong h1,
+    #godiva h1,
+    #promo h1 {
+        font-size: 62px; 
+        margin-bottom: 22px;
+    }
+    .info p {
+        font-size: 18px !important;
+    }
+    #sejong .text-wrap > div p,
+    #godiva .text-wrap > div p,
+    #promo .text-wrap > div p {
+        font-size: 18px;
+        line-height: 1.7;
+    }
+}
+
+/* 1400px 이하 */
+@media (max-width: 1400px) {
+    .graphic-slider {
+        width: 1050px;
+    }
+    .g-window {
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+    }
+    .g-track {
+        gap: 30px;
+    }
+    .g-item {
+        flex: 0 0 320px;
+        height: 400px;
+        border-radius: 26px;
+    }
+    .g-btn img {
+        width: 56px;
+        height: 56px;
+    }
+    .g-btn.prev {
+        left: -70px;
+    }
+    .g-btn.next {
+        right: -60px;
+    }
+}
+
+/* 1024px 이하 */
+@media (max-width: 1024px) {
+    /* intro */
+    .intro-wrap {
+        height: 900px;
+    }
+    .lyj {
+        content: url("../images/intro_2.png");
+        width: 850px;
+        top: 65.9%;     
+    }
+    .card {
+        width: 545px;
+        top: 59%;
+        left: 48.8%;
+    }
+    /* home */
+    .header > ul {
+        gap: 24px;
+    }
+    .header > ul > li > a {
+        font-size: 20px;
+    }
+    .profile-name {
+        top: 76%;
+    }
+    .profile-name .ko {
+        font-size: 28px;
+    }
+    .profile-name .en {
+        font-size: 22px;
+    }
+    #h_text > p {
+        font-size: 20px;
+    }
+    /* proflie */
+    .profile-card {
+        width: 90%;
+        gap: 40px;
+        padding: 30px 15px;
+    }
+    .profile-photo img {
+        width: 420px;
+        margin-top: 35px;   
+    }
+    .profile-info {
+        gap: 28px;
+        margin-top: 40px;
+    }
+    .profile-block h3 {
+        font-size: 30px;
+    }
+    .profile-block p {
+        font-size: clamp(10px, 2vw, 22px);
+    }
+    /* coding */
+    .skill-wrap {
+        display: flex;
+        flex-wrap: wrap;          
+        justify-content: center;  
+        column-gap: 80px;         
+        row-gap: 40px;            
+        max-width: 900px;
+        margin: 80px auto;
+    }
+    .skill-card {
+        flex: 0 0 calc(50% - 80px);  
+    }
+    /* web */
+    #web {
+        height: 1080px;
+        width: 100%;
+    }
+    .web-board {
+        width: 100%;
+        height: 800px;
+        margin: 40px auto 0;
+        display: flex;             
+        flex-direction: column;
+    }
+    .web-col {
+        flex: 1;
+        box-sizing: border-box;
+        display: flex;  
+        justify-content: space-between;
+        align-items: center;
+        padding: 24px 40px;
+        border-right: none;
+        border-bottom: 1px solid #e64025;
+        position: relative;
+
+    }
+    .web-col:last-child {
+        border-bottom: none;
+    }
+    .web-no {
+        font-size: 30px;
+        margin-bottom: 8px;
+    }
+    .web-type {
+        font-size: 22px;
+        margin-bottom: 20px;
+    }
+    .web-tags li {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+    .web-mockup {
+        position: static;
+        opacity: 0;
+    }
+    .web-mockup img {
+        width: 280px;
+        height: auto;
+        display: block;
+    }
+    .web-col:hover .web-mockup {
+        opacity: 1;
+        transform: translateX(0);
+    }
+    /* 6-8페이지 공통레이아웃*/
+    #sejong > div,
+    #godiva > div,
+    #promo  > div {
+        height: 100%;
+        margin: 0 auto;
+        display: flex;
+    }
+    #sejong .text,
+    #godiva .text,
+    #promo  .text {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        padding: 40px 32px;
+        background-color: #fafafa;
+    }
+    #sejong .text-wrap,
+    #godiva .text-wrap,
+    #promo  .text-wrap {
+        margin-left: 0;         
+        max-width: 420px;       
+    }
+    #sejong .text-wrap > p:first-child,
+    #godiva .text-wrap > p:first-child,
+    #promo  .text-wrap > p:first-child {
+        font-size: 18px;
+        margin-bottom: 12px;
+    }
+    #sejong h1,
+    #godiva h1,
+    #promo  h1 {
+        font-size: 48px;
+        margin-bottom: 20px;
+    }
+    .info {
+        margin-bottom: 15px;
+    }
+    .info p {
+        font-size: 15px !important;
+    }
+    #sejong .text-wrap > div p,
+    #godiva .text-wrap > div p,
+    #promo  .text-wrap > div p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+    #sejong .site,
+    #godiva .site,
+    #promo  .site {
+        flex: 1;
+        min-height: 0;
+    }
+    .site-text h1 {
+        font-size: 40px !important;
+    }
+    .site-text .go {
+        font-size: 20px;
+    }
+    /* graphic */
+    .graphic-slider {
+        width: 760px;   
+    }
+    .g-window {
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+    }
+    .g-track {
+        gap: 20px;
+    }
+    .g-item {
+        flex: 0 0 230px; 
+        height: 320px;
+        border-radius: 22px;
+    }
+    .g-btn img {
+        width: 42px;
+        height: 42px;
+    }
+    .g-btn.prev {
+        left: -55px;
+    }
+    .g-btn.next {
+        right: -45px;
+    }
+}
+/* 768px 이하 */
+@media (max-width: 768px) {
+
+    /* intro */
+    .intro-wrap {
+        height: 820px;
+    }
+    .lyj {
+        content: url("../images/intro_3.png");
+        width: 680px;
+        top: 73.2%;
+    }
+    .card {
+        width: 505px;
+        top: 71%;
+        left: 52.5%;
+    }    
+    /* home */
+    .header > ul {
+        gap: 12px;
+    }
+    .header > ul > li > a {
+        font-size: 16px;
+    }
+    #h_content {
+        padding-top: 20px;
+    }
+    .profile-name {
+        bottom: 60px;
+    }
+    .profile-name {
+        top: 78%;
+    }
+    .profile-name .ko {
+        font-size: 24px;
+    }
+    .profile-name .en {
+        font-size: 18px;
+    }
+    #h_text p {
+        width: 85%;
+        font-size: 18px;
+    }
+     /* proflie */
+    .section-title {
+        font-size: 35px;
+        margin-top: 0;  
+    }
+    .profile-card {
+        flex-direction: column;
+        align-items: center;
+        width: 60%;
+        gap: 20px;
+        padding: 28px 20px;
+        margin: 0 auto; 
+    }
+    .profile-photo {
+        width: 100%;
+        display: flex;
+        justify-content: center;   
+    }
+    .profile-photo img {
+        width: 65%;   
+        max-width: 335px;
+    }
+    .profile-info {
+        margin-top: 10px;
+        gap: 15px;
+        width: 100%;
+        text-align: center;
+    }
+    .profile-block h3 {
+        font-size: 20px;
+    }
+    .profile-block p {
+        font-size: clamp(12px, 3vw, 20px);
+        line-height: 1.5;
+    }
+
+    /* #conding */
+    .skill-wrap {
+        width: 90%;
+        max-width: 520px;
+        margin: 70px auto 0;
+        display: flex;
+        flex-direction: column;   
+        gap: 18px;
+        align-items: center;
+    }
+    .skill-card {
+        flex: none;
+        width: 100%;
+        max-width: 520px;
+        height: 140px;           
+        perspective: 1200px;
+    }
+    .skill-front,
+    .skill-back {
+        border-radius: 22px;
+        padding: 18px 16px;
+    }
+    .skill-front {
+        justify-content: center;   
+        align-items: center;
+        text-align: center;
+        padding: 0;              
+        font-size: 25px;
+        letter-spacing: 1px;
+    }
+    .skill-back {
+        font-size: 16px;
+        line-height: 1.6;
+        padding: 18px 16px;
+    }
+    
+    /* 6-8페이지 공통레이아웃 */
+    #sejong .text,
+    #godiva .text,
+    #promo  .text {
+        display: none;
+    }
+    #sejong .site,
+    #godiva .site,
+    #promo  .site {
+        flex: 0 0 auto;
+        width: 100%; 
+    }
+    .site-text h1 {
+        font-size: 60px !important;
+    }
+    .site-text .go {
+        font-size: 30px !important;
+    }
+    /* graphic */
+    .graphic-slider {
+        width: 500px; 
+    }
+    .g-modal__close {
+        top: 15px;
+        right: 20px;
+    }
+
+    .g-modal__close img {
+        width: 40px;
+        height: 40px;
+    }
+}
